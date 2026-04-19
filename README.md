@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LuxeHomes - Real Estate Website
+
+A clean, professional real estate website built with Next.js 16, featuring simple design and essential functionality.
+
+## Features
+
+✅ **Clean Design**
+- Simple, professional UI
+- Static blue color scheme (#0066CC)
+- No excessive animations
+- Responsive on all devices
+
+✅ **Property Listings**
+- Gated community properties
+- Open plots
+- High-quality images
+- "For Sale" status badges
+- Property details (beds, baths, sqft)
+
+✅ **Property Categories**
+- Houses
+- Apartments
+- Villas
+- Gated Communities
+- Open Plots
+- Commercial
+
+✅ **Core Sections**
+- Hero with search
+- Property types browser
+- Featured properties
+- Features/benefits
+- Contact form
+- Footer
+
+## Tech Stack
+
+- **Framework:** Next.js 16.2.4
+- **React:** 19.2.4
+- **Styling:** Tailwind CSS 4
+- **Icons:** Lucide React
+- **TypeScript:** Full type safety
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+├── components/
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── PropertyTypes.tsx
+│   ├── FeaturedProperties.tsx
+│   ├── Features.tsx
+│   ├── ContactSection.tsx
+│   └── Footer.tsx
+└── public/
+```
 
-## Learn More
+## Customization
 
-To learn more about Next.js, take a look at the following resources:
+### Colors
+Edit `app/globals.css`:
+```css
+:root {
+  --primary: #0066CC;  /* Main blue color */
+}
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Property Data
+Update `components/FeaturedProperties.tsx` to add your properties
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Images
+Replace Unsplash URLs with your own property images
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License
